@@ -1,0 +1,15 @@
+{
+  "name": "tutor-app",
+  "version": "1.0.0",
+  "description": "Backend service for mobile and web based tutor app",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
